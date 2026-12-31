@@ -1,5 +1,9 @@
 # Student Performance Analysis 📊
 
+# Student Performance Analysis
+
+🚀 **Live Dashboard:** [Click here to view the project](https://ghugedigambar2-sudo-student-performance-analysis-app-gbnvjm.streamlit.app/)
+
 ## About the Project
 Student Performance Analysis is a beginner-friendly data analysis project developed using Python, Pandas, NumPy, and Matplotlib.
 
